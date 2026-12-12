@@ -1,0 +1,8 @@
+{
+  "scope": "按版本顺序应用迁移并校验重放摘要，支持单事务 SQL 计划生成和执行回执。实际执行事务的职责属于调用方。",
+  "domain": "已安装版本 1 后的 0 至 7 版本、摘要相等和执行失败组合。",
+  "mutant": [
+    "    if version != m.n + 1 || !committed { return false; }",
+    "    if version != m.n + 2 || !committed { return false; }"
+  ]
+}
